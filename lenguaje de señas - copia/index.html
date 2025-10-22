@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenguaje de Señas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🤟 Lenguaje de Señas</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" data-page="home" class="active">Inicio</a></li>
+                <li><a href="#" data-page="info">Información de Ayuda</a></li>
+                <li><a href="#" data-page="game">Juego de Señas</a></li>
+                <li id="userSection" class="hidden">
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="content">
+        <!-- Home Section -->
+        <div id="home" class="content-section active">
+            <div class="home-section floating">
+                <h2>Aprende Lenguaje de Señas</h2>
+                <p>Descubre el maravilloso mundo de la comunicación visual. Nuestro sitio te ofrece herramientas interactivas para aprender y practicar el lenguaje de señas de manera divertida y efectiva.</p>
+                <a href="#" class="cta-button" data-page="game">Comenzar a Aprender</a>
+            </div>
+        </div>
+
+        <!-- Info Section -->
+        <div id="info" class="content-section">
+            <div class="info-section">
+                <h2>Información de Ayuda</h2>
+                <p style="text-align: center; margin-bottom: 2rem; font-size: 1.1rem;">
+                    El lenguaje de señas es una forma de comunicación visual que utiliza gestos, expresiones faciales y movimientos corporales.
+                </p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>🎯 ¿Qué es?</h3>
+                        <p>Es un sistema de comunicación completo que permite a las personas sordas y con dificultades auditivas comunicarse de manera efectiva.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>📚 Beneficios</h3>
+                        <p>Mejora la inclusión social, desarrolla habilidades cognitivas y permite la comunicación con la comunidad sorda.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🌟 Importancia</h3>
+                        <p>Es fundamental para crear una sociedad más inclusiva y accesible para todas las personas.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>💡 Consejos</h3>
+                        <p>Practica regularmente, mantén contacto visual y sé paciente durante el proceso de aprendizaje.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Section -->
+        <div id="game" class="content-section">
+            <div class="game-section">
+                <h2>🎮 Juego de Señas</h2>
+                <p>Practica y aprende con nuestro juego interactivo</p>
+                <div class="game-area">
+                    <div id="sign-display" class="sign-display">
+                        <img id="sign-image" src="imagenes/hola.png" alt="Seña">
+                    </div>
+                    <p id="sign-meaning">¡Hola!</p>
+                    <button class="game-button" id="next-sign-btn">Siguiente Seña</button>
+                    <button class="game-button" id="show-meaning-btn">Ver Significado</button>
+                </div>
+                <div id="score" style="margin-top: 1rem; font-size: 1.2rem;">
+                    Señas practicadas: <span id="count">0</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Colegio Luis Espinal Camps - hecho con ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
